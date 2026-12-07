@@ -4,12 +4,12 @@
     "hash": "08a29652218409a85bd7faa20243b9fe96f71d967afac68456cc5628cfacea73"
   },
   "JPMorgan (Financial Services)": {
-    "status": "unknown",
-    "hash": "7f7a37d7bfd6ef630aaa9d44ed2d09bd4876e741c6d3dea97fbc5742d0c5e11e"
+    "status": "open",
+    "hash": "ff7a05b86400ed17296a2a226869f25dcffa72b77ce5c9cdac31a8cc8215ee28"
   },
   "JPMorgan (Technology)": {
-    "status": "unknown",
-    "hash": "1e6517cad22f129485bab3fb8d9176a9c9795c9ef0ccbdaed37ebd4958a464d3"
+    "status": "open",
+    "hash": "07aea03bba81201894ac204f477bf6da24ac56171838eed681cbcab39fa3f829"
   },
   "Deutsche Bank": {
     "status": "open",
