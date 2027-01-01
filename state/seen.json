@@ -13,10 +13,10 @@
   },
   "Deutsche Bank": {
     "status": "open",
-    "hash": "97933e844fea92face1da0a89759dc3087faebf88698e9129f75e5ee4aa20686"
+    "hash": "215c39e09262b1e5865b05105a8b1a5cb83d6d3e78ee13bd671f0d7f2a82b290"
   },
   "Citi": {
     "status": "unknown",
-    "hash": "b9f73c5a6bc980b1e77293bc926c7b983d790808db68b7d4279d5c2c9a1193a6"
+    "hash": "5821bfce100a711d5f2855cf920620af147654daec2e32e4bc91fd8ab679bdd0"
   }
 }
